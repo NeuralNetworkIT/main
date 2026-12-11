@@ -6,14 +6,15 @@ Ein gemeinsames, versioniertes Lernarchiv für IT und Daten- und Prozessanalyse.
 
 ## Geplante Verzeichnisse
 
-Die folgenden Inhaltsverzeichnisse werden erst beim ersten passenden Beitrag angelegt. Keine Platzhalterdateien, leeren Ordner oder separaten README-Dateien ohne konkreten Mehrwert erstellen. Die zentrale README dient als Einstieg; dieses Dokument definiert die Ablagepfade auch dann, wenn sie noch nicht existieren.
+Die folgenden Inhaltsverzeichnisse werden erst beim ersten passenden Beitrag angelegt. Keine Platzhalterdateien, leeren Ordner oder separaten README-Dateien ohne konkreten Mehrwert erstellen. Die zentrale README dient als Einstieg; dieses Dokument definiert die Ablagepfade auch dann, wenn sie noch nicht existieren. Alle Lernmaterialpfade in diesem Dokument beziehen sich auf das Repository-Hauptverzeichnis.
 
 ```text
 main/
 ├── README.md
 ├── AGENTS.md
-├── ARCHITECTURE.md
-├── CONTRIBUTING.md
+├── docs/
+│   ├── ARCHITECTURE.md
+│   └── CONTRIBUTING.md
 ├── CLAUDE.md
 ├── .github/copilot-instructions.md
 ├── .gitignore
