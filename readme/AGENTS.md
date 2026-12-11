@@ -13,6 +13,7 @@ These instructions apply to the entire NeuralNetworkIT/main repository. It is a 
 7. Provide a concise summary, changed paths, verification and remaining uncertainties. Do not claim a check succeeded if it was not performed.
 
 ## Content and quality
+- Maintain the human-facing navigation in `.github/README.md` whenever learning directories or major exercise collections are added, renamed or removed. Link only to existing paths and verify the links. Keep technical instructions in `readme/` and avoid cluttering the start page.
 - For AP1, place theory in `01_AP1/Vorbereitung/`, exercises and recall in `01_AP1/Aufgaben/`. Do not create an original-exam directory or upload exam scans as part of the current learning collection. Compare exact hashes when available and distinguish topical overlap from identical content. Keep one canonical explanation and link to it from exercises; do not silently discard distinct examples.
 - Create content directories only when adding actual material. Never create empty directory trees, placeholder files or per-folder README files without a clear navigational need. readme/ARCHITECTURE.md defines the planned paths even if they do not yet exist.
 - Prefer UTF-8 Markdown; use relative Markdown links and descriptive file names (see readme/ARCHITECTURE.md). Preserve existing Obsidian links during migration; verify links and attachments before publishing.
