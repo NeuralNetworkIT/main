@@ -20,12 +20,17 @@ Danke für deinen Beitrag zu NeuralNetworkIT. Menschen und KI-Agenten arbeiten n
 
 Wer keine Schreibrechte hat, kann einen Fork verwenden und einen Pull Request öffnen. Keine direkten Änderungen an `main` im normalen Beitragsworkflow.
 
+## Neue Lernbereiche
+
+Wenn ein neuer Lernbereich entsteht, ergänze im selben Pull Request die [Startseite](../.github/README.md): Unter Schnellzugriff einen direkten Link zum neuen Ordner mit kurzer Beschreibung hinzufügen. Bestehende Einträge nicht doppelt anlegen; bei Umbenennungen oder Löschungen die betroffenen Links korrigieren. Einzelne Dateien innerhalb eines bestehenden Lernbereichs benötigen keinen eigenen Schnellzugriff.
+
 ## Qualitätscheck
 
 - [ ] Ablage und Dateiname entsprechen der Architektur.
 - [ ] Keine unnötigen Duplikate oder überschriebenen fremden Inhalte.
 - [ ] Inhalte verständlich, fachlich geprüft und bei Bedarf belegt.
 - [ ] Links und Anhänge funktionieren.
+- [ ] Neue Lernbereiche sind unter Schnellzugriff auf der Startseite verlinkt.
 - [ ] Keine persönlichen Daten, Geheimnisse oder nicht freigegebenen Fremdmaterialien.
 - [ ] Keine unnötigen großen Dateien, neuen Abhängigkeiten oder kostenpflichtigen Dienste.
 - [ ] KI-unterstützte Inhalte wurden vor dem Merge von einem Menschen geprüft.

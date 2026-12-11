@@ -26,7 +26,7 @@ Dieser Ordner enthält die verbindlichen Projektanweisungen, keine Lernunterlage
 
 Kopiere diesen Auftrag in deine KI:
 
-> Arbeite im Repository NeuralNetworkIT/main. Lies zuerst readme/AGENTS.md, readme/ARCHITECTURE.md und readme/CONTRIBUTING.md. Prüfe vorhandene Dateien auf Duplikate und thematische Überschneidungen. Ordne meine Materialien passend ein, prüfe die Veröffentlichungsrechte und lege nur tatsächlich benötigte Ordner an. Erstelle einen Pull Request und nenne alle Änderungen und offenen Fragen.
+> Arbeite im Repository NeuralNetworkIT/main. Lies zuerst readme/AGENTS.md, readme/ARCHITECTURE.md und readme/CONTRIBUTING.md. Prüfe vorhandene Dateien auf Duplikate und thematische Überschneidungen. Ordne meine Materialien passend ein, prüfe die Veröffentlichungsrechte und lege nur tatsächlich benötigte Ordner an. Wenn ein neuer Lernbereich entsteht, ergänze im selben Pull Request einen direkten Link mit Kurzbeschreibung unter Schnellzugriff in .github/README.md. Prüfe alle betroffenen Links. Erstelle einen Pull Request und nenne alle Änderungen und offenen Fragen.
 
 [Architektur](ARCHITECTURE.md) · [KI-Regeln](AGENTS.md) · [Beitragsregeln](CONTRIBUTING.md) · [Claude-Hinweise](CLAUDE.md)
 
