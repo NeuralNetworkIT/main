@@ -4,7 +4,9 @@
 
 Ein gemeinsames, versioniertes Lernarchiv für IT und Daten- und Prozessanalyse. Der Aufbau übernimmt die grundlegende Verzeichnisstruktur des vorhandenen Obsidian-Vaults. Die Inhalte bleiben auch ohne Obsidian direkt auf GitHub lesbar.
 
-## Verzeichnisse
+## Geplante Verzeichnisse
+
+Die folgenden Inhaltsverzeichnisse werden erst beim ersten passenden Beitrag angelegt. Keine Platzhalterdateien, leeren Ordner oder separaten README-Dateien ohne konkreten Mehrwert erstellen. Die zentrale README dient als Einstieg; dieses Dokument definiert die Ablagepfade auch dann, wenn sie noch nicht existieren.
 
 ```text
 main/
@@ -26,18 +28,18 @@ Die Zuordnung AP1/AP2 folgt dem vorhandenen Lernarchiv; sie ersetzt keine offizi
 
 ## Lernfelder
 
-- [LF01 – Betriebliches Grundwissen](01_AP1/LF01_Betriebliches_Grundwissen/README.md)
-- [LF02 – IT-Arbeitsplätze und Kundenanforderungen](01_AP1/LF02_IT_Arbeitsplaetze_und_Kundenanforderungen/README.md)
-- [LF03 – Clients in Netzwerken](01_AP1/LF03_Clients_in_Netzwerken/README.md)
-- [LF04 – IT-Grundschutz und Schutzbedarfsprozesse](01_AP1/LF04_IT_Grundschutz_und_Schutzbedarfsprozesse/README.md)
-- [LF05 – Grundlagen der Anwendungsentwicklung und Datenverwaltung](01_AP1/LF05_Grundlagen_Anwendungsentwicklung_Daten_verwalten/README.md)
-- [LF06 – IT-Service](01_AP1/LF06_IT_Service/README.md)
-- [LF07 – Cyber-physische Systeme](02_AP2/LF07_Cyber_physische_Systeme/README.md)
-- [LF08 – Systemübergreifende Anwendungsentwicklung](02_AP2/LF08_Systemuebergreifende_Anwendungsentwicklung/README.md)
-- [LF09 – Netzwerke und Dienste](02_AP2/LF09_Netzwerke_und_Dienste/README.md)
-- [LF10 – Werkzeuge des maschinellen Lernens](02_AP2/LF10_Werkzeuge_des_maschinellen_Lernens/README.md)
-- [LF11 – Prozessmanagement](02_AP2/LF11_Prozessmanagement/README.md)
-- [LF12 – Kundenspezifische Prozess- und Datenanalyse](02_AP2/LF12_Kundenspezifische_Prozess_und_Datenanalyse/README.md)
+- LF01 – Betriebliches Grundwissen: `01_AP1/LF01_Betriebliches_Grundwissen/`
+- LF02 – IT-Arbeitsplätze und Kundenanforderungen: `01_AP1/LF02_IT_Arbeitsplaetze_und_Kundenanforderungen/`
+- LF03 – Clients in Netzwerken: `01_AP1/LF03_Clients_in_Netzwerken/`
+- LF04 – IT-Grundschutz und Schutzbedarfsprozesse: `01_AP1/LF04_IT_Grundschutz_und_Schutzbedarfsprozesse/`
+- LF05 – Grundlagen der Anwendungsentwicklung und Datenverwaltung: `01_AP1/LF05_Grundlagen_Anwendungsentwicklung_Daten_verwalten/`
+- LF06 – IT-Service: `01_AP1/LF06_IT_Service/`
+- LF07 – Cyber-physische Systeme: `02_AP2/LF07_Cyber_physische_Systeme/`
+- LF08 – Systemübergreifende Anwendungsentwicklung: `02_AP2/LF08_Systemuebergreifende_Anwendungsentwicklung/`
+- LF09 – Netzwerke und Dienste: `02_AP2/LF09_Netzwerke_und_Dienste/`
+- LF10 – Werkzeuge des maschinellen Lernens: `02_AP2/LF10_Werkzeuge_des_maschinellen_Lernens/`
+- LF11 – Prozessmanagement: `02_AP2/LF11_Prozessmanagement/`
+- LF12 – Kundenspezifische Prozess- und Datenanalyse: `02_AP2/LF12_Kundenspezifische_Prozess_und_Datenanalyse/`
 
 ## Ablage und Benennung
 

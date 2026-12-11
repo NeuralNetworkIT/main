@@ -13,6 +13,7 @@ These instructions apply to the entire NeuralNetworkIT/main repository. It is a 
 7. Provide a concise summary, changed paths, verification and remaining uncertainties. Do not claim a check succeeded if it was not performed.
 
 ## Content and quality
+- Create content directories only when adding actual material. Never create empty directory trees, placeholder files or per-folder README files without a clear navigational need. ARCHITECTURE.md defines the planned paths even if they do not yet exist.
 - Prefer UTF-8 Markdown; use relative Markdown links and descriptive file names (see ARCHITECTURE.md). Preserve existing Obsidian links during migration; verify links and attachments before publishing.
 - Explain concepts accurately and distinguish facts, examples, opinions, and unverified assumptions. Include reliable source references where needed; never invent citations, exam solutions or test results.
 - Mark independently created practice questions and sample solutions as such. Avoid publishing copied textbooks, non-public exam questions, answer keys or company documents without permission.
