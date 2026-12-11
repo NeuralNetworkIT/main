@@ -6,9 +6,8 @@ Gemeinsame, öffentlich zugängliche Wissenssammlung für die Fachinformatiker-U
 
 | Bereich | Was finde ich dort? |
 | --- | --- |
-| [AP1 – Vorbereitung](01_AP1/Vorbereitung/) | Lernnotizen, Grundlagen und Formeln |
-| [AP1 – Aufgaben](01_AP1/Aufgaben/) | Selbst erstellte Übungen und Lösungen |
-| [AP1 – Originalprüfungen](01_AP1/Originalpruefungen/) | Übersicht früherer Prüfungstermine; Originale nur bei Veröffentlichungsfreigabe |
+| [AP1 – Vorbereitung](../01_AP1/Vorbereitung/) | Lernnotizen, Grundlagen und Formeln |
+| [AP1 – Aufgaben](../01_AP1/Aufgaben/) | Selbst erstellte Übungen und Lösungen |
 
 Weitere Bereiche (AP2, Praktikum, Labs) entstehen, sobald geeignete Materialien vorhanden sind.
 
@@ -23,11 +22,13 @@ Zum Lesen und Herunterladen genügt der Browser. Ein Git-Client ist nicht nötig
 
 ## Mit KI arbeiten
 
+Dieser Ordner enthält die verbindlichen Projektanweisungen, keine Lernunterlagen. Weil AGENTS.md und CLAUDE.md hier zentral abgelegt sind, müssen Codex, Claude Code und andere Agenten ausdrücklich auf diesen Ordner hingewiesen werden. GitHub Copilot erhält einen Einstiegshinweis über .github/copilot-instructions.md.
+
 Kopiere diesen Auftrag in deine KI:
 
-> Arbeite im Repository NeuralNetworkIT/main. Lies zuerst AGENTS.md, docs/ARCHITECTURE.md und docs/CONTRIBUTING.md. Prüfe vorhandene Dateien auf Duplikate und thematische Überschneidungen. Ordne meine Materialien passend ein, prüfe die Veröffentlichungsrechte und lege nur tatsächlich benötigte Ordner an. Erstelle einen Pull Request und nenne alle Änderungen und offenen Fragen.
+> Arbeite im Repository NeuralNetworkIT/main. Lies zuerst readme/AGENTS.md, readme/ARCHITECTURE.md und readme/CONTRIBUTING.md. Prüfe vorhandene Dateien auf Duplikate und thematische Überschneidungen. Ordne meine Materialien passend ein, prüfe die Veröffentlichungsrechte und lege nur tatsächlich benötigte Ordner an. Erstelle einen Pull Request und nenne alle Änderungen und offenen Fragen.
 
-[Dokumentation](docs/) · [KI-Regeln](AGENTS.md)
+[Architektur](ARCHITECTURE.md) · [KI-Regeln](AGENTS.md) · [Beitragsregeln](CONTRIBUTING.md) · [Claude-Hinweise](CLAUDE.md)
 
 ## Öffentliches Repository
 

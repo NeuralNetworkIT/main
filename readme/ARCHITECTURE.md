@@ -10,18 +10,19 @@ Die folgenden Inhaltsverzeichnisse werden erst beim ersten passenden Beitrag ang
 
 ```text
 main/
-├── README.md
-├── AGENTS.md
-├── docs/
+├── .github/
+│   ├── README.md
+│   └── copilot-instructions.md
+├── readme/
+│   ├── README.md
+│   ├── AGENTS.md
 │   ├── ARCHITECTURE.md
-│   └── CONTRIBUTING.md
-├── CLAUDE.md
-├── .github/copilot-instructions.md
+│   ├── CONTRIBUTING.md
+│   └── CLAUDE.md
 ├── .gitignore
 ├── 01_AP1/
 │   ├── Vorbereitung/      # Lernnotizen, Lernfelder LF01–LF06
-│   ├── Aufgaben/          # eigene Übungs- und Recall-Aufgaben
-│   └── Originalpruefungen/ # Terminübersicht; nur freigegebene Originale
+│   └── Aufgaben/          # eigene Übungs- und Recall-Aufgaben
 ├── 02_AP2/                 # LF07–LF12
 ├── 03_Praktikum_LF13/       # nur öffentliche, anonymisierte Vorlagen
 ├── 04_Live_und_Labs/        # fachübergreifende Praxis
@@ -30,11 +31,13 @@ main/
 
 Die Zuordnung AP1/AP2 folgt dem vorhandenen Lernarchiv; sie ersetzt keine offizielle Prüfungsstoffübersicht.
 
+Der Ordner `readme/` enthält ausschließlich Repository-Anleitungen und KI-Regeln. Die GitHub-Startseite liegt unter `.github/README.md`.
+
 ## AP1: Einordnung
 
 - **Vorbereitung/**: Erklärungen, Lernzettel, Formeln und thematische Notizen. Darunter die Lernfeldordner.
 - **Aufgaben/**: Übungsaufgaben und Recall-Dateien; bei Bedarf dieselbe Lernfeldstruktur verwenden. Lösungen klar von Aufgaben trennen.
-- **Originalpruefungen/**: Prüfungstermine und rechtmäßig öffentlich verfügbare Quellen. Originalprüfungen nur mit dokumentierter Veröffentlichungsfreigabe; keine Scans ohne Freigabe. Eigene Übungen niemals als Originalprüfung ausgeben.
+- Originalprüfungen sind derzeit nicht Teil der Sammlung. Eigene Übungen niemals als Originalprüfung ausgeben.
 - Thematisch verwandte Dokumente sind nicht automatisch Duplikate. Bei gleicher Funktion und gleichem Inhalt die bessere Version behalten oder ergänzen. Lernnotiz und passende Übung dürfen beide bestehen.
 
 ## Lernfelder

@@ -4,9 +4,9 @@ Danke für deinen Beitrag zu NeuralNetworkIT. Menschen und KI-Agenten arbeiten n
 
 ## Vor dem Beitrag
 
-- [AGENTS.md](../AGENTS.md) und [ARCHITECTURE.md](ARCHITECTURE.md) lesen.
+- [AGENTS.md](AGENTS.md) und [ARCHITECTURE.md](ARCHITECTURE.md) lesen.
 - Repository nach bereits vorhandenen Inhalten durchsuchen.
-- Lernfeld und passende Ablage auswählen: AP1-Vorbereitung, AP1-Aufgaben oder Originalprüfungsübersicht.
+- Lernfeld und passende Ablage auswählen: AP1-Vorbereitung oder AP1-Aufgaben.
 - Prüfen, ob die Veröffentlichung erlaubt ist. Dieses Repository ist öffentlich.
 
 ## Git-Workflow
