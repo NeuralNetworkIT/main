@@ -2,17 +2,9 @@
 
 Gemeinsame, öffentlich zugängliche Wissenssammlung für die Fachinformatiker-Umschulung mit Schwerpunkt Daten- und Prozessanalyse. Hier sammeln wir eigene Lernnotizen, Beispiele, Übungen und technische Dokumentation.
 
-## Navigation
+## Lernmaterialien
 
-| Bereich | Inhalt |
-| --- | --- |
-| [01_AP1](01_AP1/README.md) | Grundlagen und Lernfelder 01–06 |
-| [02_AP2](02_AP2/README.md) | Vertiefung und Lernfelder 07–12 |
-| [03_Praktikum_LF13](03_Praktikum_LF13/README.md) | Allgemeine Praktikums- und Projektvorlagen |
-| [04_Live_und_Labs](04_Live_und_Labs/README.md) | Praxisübungen und Experimente |
-| [99_System](99_System/README.md) | Vorlagen, Quellenverweise und Hilfswerkzeuge |
-
-Die Einteilung orientiert sich am bisherigen Lernarchiv und ist keine verbindliche Aussage zum Prüfungsstoff.
+Die Verzeichnisse entstehen erst, wenn tatsächlich passende Lernmaterialien beigetragen werden. Die geplante Einteilung und die verbindlichen Ablagepfade stehen in der [Architektur](ARCHITECTURE.md). Es werden keine leeren Ordner oder Platzhalter-READMEs angelegt.
 
 ## Mitmachen
 
