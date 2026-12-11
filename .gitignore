@@ -1,0 +1,42 @@
+# Lokale Obsidian-Konfiguration und installierte Plugins
+.obsidian/
+.trash/
+
+# Lokale IDE- und Betriebssystemdateien
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Python / JavaScript
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+.pytest_cache/
+dist/
+build/
+
+# Geheimnisse und lokale Konfiguration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+
+# Private Daten und Arbeitsdateien
+private/
+privat/
+local/
+*.log
+*.tmp
+*.bak
+*.zip
+*.7z
+*.rar
