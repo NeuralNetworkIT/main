@@ -1,6 +1,6 @@
 # NeuralNetworkIT / main
 
-Gemeinsame, öffentlich zugängliche Wissenssammlung für die Fachinformatiker-Umschulung mit Schwerpunkt Daten- und Prozessanalyse. Hier sammeln wir eigene Lernnotizen, Beispiele, Übungen und technische Dokumentation.
+Gemeinsame, öffentlich zugängliche Wissenssammlung für die Fachinformatiker-Umschulung. Hier sammeln wir eigene Lernnotizen, Beispiele, Übungen und technische Dokumentation.
 
 ## Lernmaterialien
 
@@ -11,7 +11,7 @@ Die Verzeichnisse entstehen erst, wenn tatsächlich passende Lernmaterialien bei
 1. [Architektur](ARCHITECTURE.md) und [Beitragsregeln](CONTRIBUTING.md) lesen.
 2. Bestehende Inhalte prüfen und passende Lernfelder auswählen.
 3. Einen Branch erstellen, Änderungen vornehmen und einen Pull Request öffnen.
-4. Änderungen von einem anderen Mitglied prüfen lassen.
+
 
 ## Hinweise für KI-Agenten
 
@@ -19,4 +19,4 @@ Vor jeder Bearbeitung zuerst [AGENTS.md](AGENTS.md), [ARCHITECTURE.md](ARCHITECT
 
 ## Öffentlichkeit und Sicherheit
 
-Alle veröffentlichten Dateien und die Git-Historie sind öffentlich sichtbar. Nur eigene oder ausdrücklich zur Veröffentlichung freigegebene Inhalte hochladen. Keine personenbezogenen Daten, Zugangsdaten, internen Firmenunterlagen oder nicht freigegebenen Prüfungs- und Lehrbuchmaterialien. Dieses Repository verwendet keine kostenpflichtigen Dienste als Voraussetzung.
+Alle veröffentlichten Dateien und die Git-Historie sind öffentlich sichtbar. Nur eigene oder ausdrücklich zur Veröffentlichung freigegebene Inhalte hochladen. Keine personenbezogenen Daten, Zugangsdaten, internen Firmenunterlagen.
