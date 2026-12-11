@@ -1,3 +1,3 @@
 # Copilot repository instructions
 
-Read the root [AGENTS.md](../AGENTS.md), [ARCHITECTURE.md](../docs/ARCHITECTURE.md) and [CONTRIBUTING.md](../docs/CONTRIBUTING.md) before proposing or making changes. Follow their public-content checks, learning-field layout, naming conventions, branch/PR workflow, and cost restrictions. Inspect the target directory and check for duplicates first. Never publish personal data, secrets, or unauthorized copyrighted material. Do not bypass maintainer review.
+Before modifying this repository, read [readme/AGENTS.md](../readme/AGENTS.md), [readme/ARCHITECTURE.md](../readme/ARCHITECTURE.md), and [readme/CONTRIBUTING.md](../readme/CONTRIBUTING.md) in full. Follow their content, privacy, copyright, naming, duplication, branch and cost rules. The readme directory is for project instructions only, not learning materials. Do not bypass maintainer review.
