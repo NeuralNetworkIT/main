@@ -4,7 +4,7 @@
 These instructions apply to the entire NeuralNetworkIT/main repository. It is a public collaborative IT learning repository, not a production application. Learning documents are normally written in German; use English technical terms where appropriate.
 
 ## Required workflow before editing or uploading
-1. Read README.md, ARCHITECTURE.md and CONTRIBUTING.md in full. Read any applicable nested instructions and inspect the current target folder. Use the actual current repository state; do not assume paths or content.
+1. Read README.md, docs/ARCHITECTURE.md and docs/CONTRIBUTING.md in full. Read any applicable nested instructions and inspect the current target folder. Use the actual current repository state; do not assume paths or content.
 2. Search for related files, duplicate topics and existing references. Prefer extending a relevant existing document over creating redundant notes. Never replace or delete another contribution blindly.
 3. Classify each file by learning field and content type. Follow the established names and folder conventions. If placement remains ambiguous, propose a location and ask before publishing.
 4. Check every incoming file, including archives, images, metadata and source code, for confidential information, personal data, secrets, copyright restrictions and unsafe executable content. Do not upload if authorization is unclear. Never commit an entire archive without inspecting and selecting its contents.
@@ -14,8 +14,8 @@ These instructions apply to the entire NeuralNetworkIT/main repository. It is a 
 
 ## Content and quality
 - For AP1, place theory in `01_AP1/Vorbereitung/`, exercises and recall in `01_AP1/Aufgaben/`, and references to original exams in `01_AP1/Originalpruefungen/`. Original exam scans require documented public redistribution permission. Compare exact hashes when available and distinguish topical overlap from identical content. Keep one canonical explanation and link to it from exercises; do not silently discard distinct examples.
-- Create content directories only when adding actual material. Never create empty directory trees, placeholder files or per-folder README files without a clear navigational need. ARCHITECTURE.md defines the planned paths even if they do not yet exist.
-- Prefer UTF-8 Markdown; use relative Markdown links and descriptive file names (see ARCHITECTURE.md). Preserve existing Obsidian links during migration; verify links and attachments before publishing.
+- Create content directories only when adding actual material. Never create empty directory trees, placeholder files or per-folder README files without a clear navigational need. docs/ARCHITECTURE.md defines the planned paths even if they do not yet exist.
+- Prefer UTF-8 Markdown; use relative Markdown links and descriptive file names (see docs/ARCHITECTURE.md). Preserve existing Obsidian links during migration; verify links and attachments before publishing.
 - Explain concepts accurately and distinguish facts, examples, opinions, and unverified assumptions. Include reliable source references where needed; never invent citations, exam solutions or test results.
 - Mark independently created practice questions and sample solutions as such. Avoid publishing copied textbooks, non-public exam questions, answer keys or company documents without permission.
 - Do not upload personal notes, school or company account details, real customer data, credentials, private configuration, or identifying metadata. Public commits are visible and may remain accessible after deletion.
