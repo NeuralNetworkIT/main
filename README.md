@@ -1,6 +1,6 @@
 # NeuralNetworkIT / main
 
-Gemeinsame Lernsammlung für Fachinformatiker – Daten- und Prozessanalyse und verwandte IT-Themen.
+Gemeinsame, öffentlich zugängliche Wissenssammlung für die Fachinformatiker-Umschulung. Hier sammeln wir eigene Lernnotizen, Beispiele, Übungen und technische Dokumentation.
 
 ## Lernen
 
